@@ -1,0 +1,48 @@
+error_message,error_type,explanation,fix_suggestion,severity
+Invalid character at line 5,Lexical Error,It looks like an unsupported character was found in the source code. Programming languages only allow specific valid characters. The compiler stopped because it could not recognize this character.,Remove or replace the invalid character.,Low
+Illegal symbol outside preprocessor directive,Lexical Error,You used a symbol that is only valid inside a preprocessor directive such as #include or #define. The compiler encountered it in an invalid location.,Use the symbol only inside a valid preprocessor directive or remove it.,Low
+Unrecognized character,Lexical Error,"The compiler found a character it does not recognize. Since it does not belong to the allowed character set, tokenization failed.",Remove or replace the invalid character.,Low
+Unsupported Unicode character,Lexical Error,The source code contains a Unicode character not supported by the compiler. Some compilers only support standard ASCII characters by default.,Replace it with a supported character.,Low
+Identifier cannot start with a digit,Lexical Error,"You attempted to name an identifier starting with a number. In C/C++, identifiers must begin with a letter or underscore.",Rename the identifier so it starts with a letter or underscore.,Low
+Invalid identifier,Lexical Error,The identifier violates naming rules defined by the language. Identifiers must follow proper syntax conventions.,Rename the identifier properly following naming rules.,Low
+Identifier contains illegal character,Lexical Error,"The identifier includes characters that are not allowed. Only letters, digits, and underscores are permitted.",Remove illegal characters from the identifier.,Low
+Identifier length exceeds limit,Lexical Error,The identifier name is too long. Some compilers impose limits on identifier length.,Use a shorter identifier name.,Low
+Unterminated string literal,Lexical Error,You started a string using a double quote but did not close it. String literals must begin and end with double quotes.,Add the missing closing double quote.,Medium
+Missing closing double quote,Lexical Error,A string literal is missing its ending double quote. The compiler cannot determine where the string ends.,Close the string properly by adding a double quote.,Medium
+String literal spans multiple lines,Lexical Error,"A string continues onto the next line without proper termination. In C/C++, strings cannot span multiple lines unless escaped correctly.",Close the string before the newline.,Medium
+Unterminated character literal,Lexical Error,You opened a character literal using a single quote but did not close it. Character literals must contain exactly one character.,Add the missing closing single quote.,Medium
+Missing closing single quote,Lexical Error,A character literal is missing its closing single quote. The compiler cannot determine its boundary.,Add the missing single quote.,Medium
+Empty character literal,Lexical Error,You used an empty character literal. Character literals must contain exactly one character.,Insert a valid character between the single quotes.,Low
+Multi character literal,Lexical Error,The character literal contains more than one character. Only one character is allowed inside single quotes.,Use only one character inside the literal.,Low
+Invalid escape sequence,Lexical Error,You used a backslash escape sequence that is not valid. Only specific escape sequences such as \n or \t are allowed.,Use a valid escape sequence.,Low
+Unknown escape character,Lexical Error,The escape character used after the backslash is not recognized by the compiler.,Replace it with a valid escape character.,Low
+Incomplete escape sequence,Lexical Error,The escape sequence is incomplete. Some escape sequences require additional characters.,Complete the escape sequence properly.,Low
+Invalid numeric constant,Lexical Error,The numeric constant is incorrectly formatted. Numbers must follow specific syntax rules.,Correct the numeric value format.,Low
+Invalid octal digit,Lexical Error,An octal constant contains digits outside the range 0 to 7. Octal numbers can only contain digits from 0 to 7.,Use valid octal digits.,Low
+Invalid hexadecimal digit,Lexical Error,A hexadecimal constant contains invalid characters. Hexadecimal digits must be between 0-9 and A-F.,Use valid hexadecimal digits.,Low
+Invalid operator,Lexical Error,The operator used is not supported by the language. The compiler cannot recognize it as a valid operator.,Use a valid operator.,Low
+Unknown operator symbol,Lexical Error,The operator symbol is not recognized by the compiler.,Replace it with a valid operator symbol.,Low
+Unterminated comment,Lexical Error,A multi-line comment was opened but not properly closed. Comments must end with the correct closing symbol.,Close the comment properly.,Medium
+Nested comments not allowed,Lexical Error,You placed a comment inside another multi-line comment. Nested comments are not allowed in C/C++.,Avoid nesting comments.,Low
+Invalid preprocessor directive,Lexical Error,The preprocessor directive used after # is invalid. Only specific directives are supported.,Use a valid preprocessor directive.,Low
+Missing header file name,Lexical Error,The #include directive is missing a header file name.,Specify a valid header file name.,Low
+Unknown token,Lexical Error,The compiler encountered a token it does not recognize.,Remove or replace the unknown token.,Low
+Invalid token sequence,Lexical Error,The sequence of tokens does not form valid syntax.,Correct the token sequence.,Low
+Missing semicolon,Syntax Error,"It looks like you forgot to add a semicolon (;). In C/C++, every statement must end with a semicolon. The compiler encountered the next token and did not know where the previous statement ended.",Add a semicolon at the end of the statement.,Medium
+Expected closing brace,Syntax Error,You opened a block using '{' but did not close it. Every opening brace must have a matching closing brace.,Add the missing closing brace.,High
+Missing opening brace,Syntax Error,A code block is missing its opening brace. Blocks such as functions or loops require braces.,Add the opening brace.,High
+Extra closing brace,Syntax Error,There is an extra closing brace that does not match any opening brace.,Remove the extra brace.,Medium
+Unmatched brace,Syntax Error,A brace does not have a matching pair. Every opening brace must have a corresponding closing brace.,Add the corresponding brace.,High
+Missing closing parenthesis,Syntax Error,You opened a parenthesis but did not close it.,Add the missing closing parenthesis.,Medium
+Unmatched parenthesis,Syntax Error,A parenthesis does not have a matching pair.,Add the corresponding parenthesis.,Medium
+Extra parenthesis,Syntax Error,There is an extra parenthesis that does not match any opening parenthesis.,Remove the extra parenthesis.,Low
+Missing closing bracket,Syntax Error,A closing bracket is missing in the expression.,Add the missing bracket.,Medium
+Unmatched bracket,Syntax Error,A bracket does not have a matching pair.,Add the corresponding bracket.,Medium
+Invalid statement,Syntax Error,The statement does not follow correct syntax rules of the language.,Rewrite the statement correctly.,Medium
+Expression expected,Syntax Error,The compiler expected a valid expression at this location.,Provide a valid expression.,Low
+Statement expected,Syntax Error,A valid statement was expected at this location in the code.,Write a proper statement.,Low
+Else without matching if,Syntax Error,You used an else statement without a corresponding if statement.,Add a corresponding if statement.,Medium
+Return outside function,Syntax Error,A return statement was used outside of a function. Return statements can only appear inside function bodies.,Move the return statement into a function.,High
+Return type mismatch,Syntax Error,The returned value does not match the declared return type of the function.,Fix the return type or the returned value.,Medium
+Unexpected end of file,Syntax Error,The program ended before completing a block or structure. The compiler was expecting additional code or a closing symbol.,Complete the missing code.,High
+Missing closing token,Syntax Error,"A required closing token such as a brace, parenthesis, or bracket is missing.",Add the missing token.,High

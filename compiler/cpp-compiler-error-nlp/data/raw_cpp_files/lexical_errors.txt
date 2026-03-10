@@ -1,0 +1,57 @@
+Error: Invalid character '@' at line 5
+Error: Illegal symbol '#' outside preprocessor directive
+Error: Unrecognized character '$'
+Error: Unsupported Unicode character '₹'
+
+Error: Identifier cannot start with a digit
+Error: Invalid identifier '123abc'
+Error: Identifier contains illegal character '_$'
+Error: Identifier length exceeds maximum allowed limit
+
+Error: Unterminated string literal
+Error: Missing closing double quote '"'
+Error: Newline encountered before closing string literal
+
+Error: Unterminated character literal
+Error: Missing closing single quote '''
+Error: Empty character literal
+Error: Multi-character constant is not allowed
+
+Error: Invalid escape sequence '\z'
+Error: Unknown escape character '\q'
+Error: Incomplete escape sequence
+
+Error: Invalid numeric constant '12.3.4'
+Error: Multiple decimal points in number
+Error: Invalid digit in octal constant
+Error: Invalid digit in hexadecimal constant
+Error: Incomplete exponent in floating constant
+Error: Missing digits after exponent symbol
+
+Error: Invalid suffix 'abc' on integer constant
+Error: Invalid suffix 'kk' on floating constant
+Error: Unknown literal suffix
+
+Error: Invalid operator '**'
+Error: Invalid operator '<<<'
+Error: Invalid operator combination '=>'
+Error: Unknown operator symbol
+
+Error: Unterminated multi-line comment
+Error: End of file reached before closing comment
+Error: Nested multi-line comments are not allowed
+
+Error: Invalid preprocessor directive
+Error: '#' symbol used outside preprocessor context
+Error: Missing header file name after #include
+Error: Invalid macro definition
+
+Error: String literal used instead of character literal
+Error: Character literal used instead of string literal
+Error: Mismatched quotation marks
+
+Error: Unable to tokenize input
+Error: Unknown token '$$'
+Error: Invalid token sequence
+
+

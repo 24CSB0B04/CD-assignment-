@@ -1,0 +1,72 @@
+Error: Expected ';' before '}'
+Error: Missing semicolon at end of statement
+Error: ';' expected after expression
+Error: Expected '}' before end of file
+Error: Missing opening brace '{'
+Error: Extra closing brace '}'
+Error: Unmatched '{'
+Error: Expected ')' before ';'
+Error: Missing closing parenthesis ')'
+Error: Unmatched '('
+Error: Extra ')'
+Error: Expected ')' before ';'
+Error: Missing closing parenthesis ')'
+Error: Unmatched '('
+Error: Extra ')'
+Error: Expected ']' before ';'
+Error: Missing closing bracket ']'
+Error: Unmatched '['
+Error: Invalid statement
+Error: Expression expected
+Error: Statement expected
+Error: Empty statement not allowed here
+Error: Expected '(' after 'if'
+Error: Expected ')' after condition
+Error: 'else' without matching 'if'
+Error: Invalid condition expression
+Error: Expected ';' in 'for' statement
+Error: Invalid for-loop initialization
+Error: Missing condition in while loop
+Error: Expected 'while' after 'do' block
+Error: Expected '(' after function name
+Error: Missing parameter list
+Error: Expected ')' before '{'
+Error: Function body missing
+Error: Invalid return type
+Error: Return statement outside of function
+Error: Return type mismatch
+Error: Expected expression after 'return'
+Error: Expected identifier after type specifier
+Error: Invalid declarator
+Error: Initialization syntax error
+Error: Lvalue required as left operand of assignment
+Error: Invalid assignment expression
+Error: Expected '=' in assignment
+Error: Operator expected
+Error: Invalid use of binary operator
+Error: Missing operand
+Error: Too many operands
+Error: 'case' label not within a switch statement
+Error: Duplicate 'case' label
+Error: 'default' label not within switch
+Error: Expected ':' after 'case'
+Error: 'break' statement not within loop or switch
+Error: 'continue' statement not within loop
+Error: Expected ';' after class definition
+Error: Invalid class member declaration
+Error: Missing access specifier
+Error: Template argument list expected
+Error: Invalid template parameter
+Error: Expected '>' before identifier
+Error: Expected '{' after namespace name
+Error: Missing closing brace for namespace
+Error: #include expects "FILENAME" or <FILENAME>
+Error: Invalid macro syntax
+Error: Unterminated #if directive
+Error: Invalid expression
+Error: Expected primary-expression
+Error: Invalid use of parentheses
+Error: Ambiguous expression
+Error: Unexpected end of file
+Error: Incomplete statement at end of file
+Error: Missing closing token before EOF

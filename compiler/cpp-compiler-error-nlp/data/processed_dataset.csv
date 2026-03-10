@@ -1,0 +1,48 @@
+error_message,error_type,explanation,fix_suggestion,severity
+invalid character at line 5,Lexical Error,the character is not allowed in the source code.,Remove or replace the invalid character.,Low
+illegal symbol outside preprocessor directive,Lexical Error,the symbol can only be used in preprocessor directives.,Use the symbol only in valid directives.,Low
+unrecognized character,Lexical Error,the compiler encountered an unknown character.,Remove the invalid character.,Low
+unsupported unicode character,Lexical Error,the source code contains an unsupported unicode character.,Replace with a supported character.,Low
+identifier cannot start with a digit,Lexical Error,identifiers must begin with a letter or underscore.,Rename the identifier.,Low
+invalid identifier,Lexical Error,identifiers cannot start with numeric digits.,Rename the identifier properly.,Low
+identifier contains illegal character,Lexical Error,identifiers may only contain letters digits and underscores.,Remove illegal characters.,Low
+identifier length exceeds limit,Lexical Error,the identifier name is too long.,Use a shorter identifier name.,Low
+unterminated string literal,Lexical Error,a string was opened but not closed.,Add the missing closing quote.,Medium
+missing closing double quote,Lexical Error,the string literal is missing its closing quote.,Close the string properly.,Medium
+string literal spans multiple lines,Lexical Error,a string spans multiple lines without termination.,Close the string before the newline.,Medium
+unterminated character literal,Lexical Error,a character literal was opened but not closed.,Add the missing closing quote.,Medium
+missing closing single quote,Lexical Error,a character literal is missing a closing quote.,Add the missing quote.,Medium
+empty character literal,Lexical Error,a character literal must contain one character.,Insert a valid character.,Low
+multi character literal,Lexical Error,a character literal contains more than one character.,Use only one character.,Low
+invalid escape sequence,Lexical Error,the escape sequence is not valid.,Use a valid escape sequence.,Low
+unknown escape character,Lexical Error,the escape character is not recognized.,Replace with a valid escape character.,Low
+incomplete escape sequence,Lexical Error,the escape sequence is incomplete.,Complete the escape sequence.,Low
+invalid numeric constant,Lexical Error,a numeric constant is incorrectly formatted.,Correct the numeric value.,Low
+invalid octal digit,Lexical Error,octal constants can only contain digits from 0 to 7.,Use valid octal digits.,Low
+invalid hexadecimal digit,Lexical Error,hexadecimal constants contain invalid characters.,Use valid hexadecimal digits.,Low
+invalid operator,Lexical Error,the operator is not supported in the language.,Use a valid operator.,Low
+unknown operator symbol,Lexical Error,the operator symbol is not recognized.,Replace with a valid operator.,Low
+unterminated comment,Lexical Error,a comment was opened but not closed.,Close the comment properly.,Medium
+nested comments not allowed,Lexical Error,multi line comments cannot be nested.,Avoid nesting comments.,Low
+invalid preprocessor directive,Lexical Error,the preprocessor directive is invalid.,Use a valid directive.,Low
+missing header file name,Lexical Error,a header file name is missing in include directive.,Specify a header file.,Low
+unknown token,Lexical Error,the token is not recognized by the compiler.,Remove or replace the token.,Low
+invalid token sequence,Lexical Error,the sequence of tokens is invalid.,Correct the token sequence.,Low
+missing semicolon, Syntax Error,a semicolon is missing in the statement., Add a semicolon at the end of the statement.,Medium
+expected closing brace, Syntax Error,a closing brace is missing for a code block., Add the missing brace.,High
+missing opening brace, Syntax Error,a code block is missing its opening brace., Add the opening brace.,High
+extra closing brace, Syntax Error,there is an extra closing brace., Remove the extra brace.,Medium
+unmatched brace, Syntax Error,a brace does not have a matching pair., Add the corresponding brace.,High
+missing closing parenthesis, Syntax Error,a closing parenthesis is missing., Add the missing parenthesis.,Medium
+unmatched parenthesis, Syntax Error,a parenthesis does not have a matching pair., Add the corresponding parenthesis.,Medium
+extra parenthesis, Syntax Error,there is an extra parenthesis., Remove the extra parenthesis.,Low
+missing closing bracket, Syntax Error,a closing bracket is missing in an expression., Add the missing bracket.,Medium
+unmatched bracket, Syntax Error,a bracket does not have a matching pair., Add the corresponding bracket.,Medium
+invalid statement, Syntax Error,the statement does not follow correct syntax., Rewrite the statement.,Medium
+expression expected, Syntax Error,the compiler expected an expression., Provide a valid expression.,Low
+statement expected, Syntax Error,a valid statement was expected., Write a proper statement.,Low
+else without matching if, Syntax Error,an else statement must be paired with an if statement., Add a corresponding if statement.,Medium
+return outside function, Syntax Error,return statements can only appear inside functions., Move the return statement into a function.,High
+return type mismatch, Syntax Error,the returned value does not match the function type., Fix the return type.,Medium
+unexpected end of file, Syntax Error,the program ended before completing a block., Complete the missing code.,High
+missing closing token, Syntax Error,a required closing token is missing., Add the missing token.,High

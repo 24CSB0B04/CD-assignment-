@@ -1,0 +1,142 @@
+input,target
+invalid character at line 5,the character is not allowed in the source code.
+illegal symbol outside preprocessor directive,the symbol can only be used in preprocessor directives.
+unrecognized character,the compiler encountered an unknown character.
+unsupported unicode character,the source code contains an unsupported unicode character.
+identifier cannot start with a digit,identifiers must begin with a letter or underscore.
+invalid identifier,identifiers cannot start with numeric digits.
+identifier contains illegal character,identifiers may only contain letters digits and underscores.
+identifier length exceeds limit,the identifier name is too long.
+unterminated string literal,a string was opened but not closed.
+missing closing double quote,the string literal is missing its closing quote.
+string literal spans multiple lines,a string spans multiple lines without termination.
+unterminated character literal,a character literal was opened but not closed.
+missing closing single quote,a character literal is missing a closing quote.
+empty character literal,a character literal must contain one character.
+multi character literal,a character literal contains more than one character.
+invalid escape sequence,the escape sequence is not valid.
+unknown escape character,the escape character is not recognized.
+incomplete escape sequence,the escape sequence is incomplete.
+invalid numeric constant,a numeric constant is incorrectly formatted.
+invalid octal digit,octal constants can only contain digits from 0 to 7.
+invalid hexadecimal digit,hexadecimal constants contain invalid characters.
+invalid operator,the operator is not supported in the language.
+unknown operator symbol,the operator symbol is not recognized.
+unterminated comment,a comment was opened but not closed.
+nested comments not allowed,multi line comments cannot be nested.
+invalid preprocessor directive,the preprocessor directive is invalid.
+missing header file name,a header file name is missing in include directive.
+unknown token,the token is not recognized by the compiler.
+invalid token sequence,the sequence of tokens is invalid.
+missing semicolon,a semicolon is missing in the statement.
+expected closing brace,a closing brace is missing for a code block.
+missing opening brace,a code block is missing its opening brace.
+extra closing brace,there is an extra closing brace.
+unmatched brace,a brace does not have a matching pair.
+missing closing parenthesis,a closing parenthesis is missing.
+unmatched parenthesis,a parenthesis does not have a matching pair.
+extra parenthesis,there is an extra parenthesis.
+missing closing bracket,a closing bracket is missing in an expression.
+unmatched bracket,a bracket does not have a matching pair.
+invalid statement,the statement does not follow correct syntax.
+expression expected,the compiler expected an expression.
+statement expected,a valid statement was expected.
+else without matching if,an else statement must be paired with an if statement.
+return outside function,return statements can only appear inside functions.
+return type mismatch,the returned value does not match the function type.
+unexpected end of file,the program ended before completing a block.
+missing closing token,a required closing token is missing.
+Compiler error: invalid character at line 5,the character is not allowed in the source code.
+invalid character at line 5,This error occurs because the character is not allowed in the source code.
+Compiler error: illegal symbol outside preprocessor directive,the symbol can only be used in preprocessor directives.
+illegal symbol outside preprocessor directive,This error occurs because the symbol can only be used in preprocessor directives.
+Compiler error: unrecognized character,the compiler encountered an unknown character.
+unrecognized character,This error occurs because the compiler encountered an unknown character.
+Compiler error: unsupported unicode character,the source code contains an unsupported unicode character.
+unsupported unicode character,This error occurs because the source code contains an unsupported unicode character.
+Compiler error: identifier cannot start with a digit,identifiers must begin with a letter or underscore.
+identifier cannot start with a digit,This error occurs because identifiers must begin with a letter or underscore.
+Compiler error: invalid identifier,identifiers cannot start with numeric digits.
+invalid identifier,This error occurs because identifiers cannot start with numeric digits.
+Compiler error: identifier contains illegal character,identifiers may only contain letters digits and underscores.
+identifier contains illegal character,This error occurs because identifiers may only contain letters digits and underscores.
+Compiler error: identifier length exceeds limit,the identifier name is too long.
+identifier length exceeds limit,This error occurs because the identifier name is too long.
+Compiler error: unterminated string literal,a string was opened but not closed.
+unterminated string literal,This error occurs because a string was opened but not closed.
+Compiler error: missing closing double quote,the string literal is missing its closing quote.
+missing closing double quote,This error occurs because the string literal is missing its closing quote.
+Compiler error: string literal spans multiple lines,a string spans multiple lines without termination.
+string literal spans multiple lines,This error occurs because a string spans multiple lines without termination.
+Compiler error: unterminated character literal,a character literal was opened but not closed.
+unterminated character literal,This error occurs because a character literal was opened but not closed.
+Compiler error: missing closing single quote,a character literal is missing a closing quote.
+missing closing single quote,This error occurs because a character literal is missing a closing quote.
+Compiler error: empty character literal,a character literal must contain one character.
+empty character literal,This error occurs because a character literal must contain one character.
+Compiler error: multi character literal,a character literal contains more than one character.
+multi character literal,This error occurs because a character literal contains more than one character.
+Compiler error: invalid escape sequence,the escape sequence is not valid.
+invalid escape sequence,This error occurs because the escape sequence is not valid.
+Compiler error: unknown escape character,the escape character is not recognized.
+unknown escape character,This error occurs because the escape character is not recognized.
+Compiler error: incomplete escape sequence,the escape sequence is incomplete.
+incomplete escape sequence,This error occurs because the escape sequence is incomplete.
+Compiler error: invalid numeric constant,a numeric constant is incorrectly formatted.
+invalid numeric constant,This error occurs because a numeric constant is incorrectly formatted.
+Compiler error: invalid octal digit,octal constants can only contain digits from 0 to 7.
+invalid octal digit,This error occurs because octal constants can only contain digits from 0 to 7.
+Compiler error: invalid hexadecimal digit,hexadecimal constants contain invalid characters.
+invalid hexadecimal digit,This error occurs because hexadecimal constants contain invalid characters.
+Compiler error: invalid operator,the operator is not supported in the language.
+invalid operator,This error occurs because the operator is not supported in the language.
+Compiler error: unknown operator symbol,the operator symbol is not recognized.
+unknown operator symbol,This error occurs because the operator symbol is not recognized.
+Compiler error: unterminated comment,a comment was opened but not closed.
+unterminated comment,This error occurs because a comment was opened but not closed.
+Compiler error: nested comments not allowed,multi line comments cannot be nested.
+nested comments not allowed,This error occurs because multi line comments cannot be nested.
+Compiler error: invalid preprocessor directive,the preprocessor directive is invalid.
+invalid preprocessor directive,This error occurs because the preprocessor directive is invalid.
+Compiler error: missing header file name,a header file name is missing in include directive.
+missing header file name,This error occurs because a header file name is missing in include directive.
+Compiler error: unknown token,the token is not recognized by the compiler.
+unknown token,This error occurs because the token is not recognized by the compiler.
+Compiler error: invalid token sequence,the sequence of tokens is invalid.
+invalid token sequence,This error occurs because the sequence of tokens is invalid.
+Compiler error: missing semicolon,a semicolon is missing in the statement.
+missing semicolon,This error occurs because a semicolon is missing in the statement.
+Compiler error: expected closing brace,a closing brace is missing for a code block.
+expected closing brace,This error occurs because a closing brace is missing for a code block.
+Compiler error: missing opening brace,a code block is missing its opening brace.
+missing opening brace,This error occurs because a code block is missing its opening brace.
+Compiler error: extra closing brace,there is an extra closing brace.
+extra closing brace,This error occurs because there is an extra closing brace.
+Compiler error: unmatched brace,a brace does not have a matching pair.
+unmatched brace,This error occurs because a brace does not have a matching pair.
+Compiler error: missing closing parenthesis,a closing parenthesis is missing.
+missing closing parenthesis,This error occurs because a closing parenthesis is missing.
+Compiler error: unmatched parenthesis,a parenthesis does not have a matching pair.
+unmatched parenthesis,This error occurs because a parenthesis does not have a matching pair.
+Compiler error: extra parenthesis,there is an extra parenthesis.
+extra parenthesis,This error occurs because there is an extra parenthesis.
+Compiler error: missing closing bracket,a closing bracket is missing in an expression.
+missing closing bracket,This error occurs because a closing bracket is missing in an expression.
+Compiler error: unmatched bracket,a bracket does not have a matching pair.
+unmatched bracket,This error occurs because a bracket does not have a matching pair.
+Compiler error: invalid statement,the statement does not follow correct syntax.
+invalid statement,This error occurs because the statement does not follow correct syntax.
+Compiler error: expression expected,the compiler expected an expression.
+expression expected,This error occurs because the compiler expected an expression.
+Compiler error: statement expected,a valid statement was expected.
+statement expected,This error occurs because a valid statement was expected.
+Compiler error: else without matching if,an else statement must be paired with an if statement.
+else without matching if,This error occurs because an else statement must be paired with an if statement.
+Compiler error: return outside function,return statements can only appear inside functions.
+return outside function,This error occurs because return statements can only appear inside functions.
+Compiler error: return type mismatch,the returned value does not match the function type.
+return type mismatch,This error occurs because the returned value does not match the function type.
+Compiler error: unexpected end of file,the program ended before completing a block.
+unexpected end of file,This error occurs because the program ended before completing a block.
+Compiler error: missing closing token,a required closing token is missing.
+missing closing token,This error occurs because a required closing token is missing.
